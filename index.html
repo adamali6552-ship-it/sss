@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Coffee Alchemist | Brewed Magic</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Garamond', serif;
+            background: #0f0c29; /* Dark midnight blue */
+            background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+        }
+
+        nav h1 { font-style: italic; letter-spacing: 2px; color: #d4af37; } /* Gold color */
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: url('https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero h2 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+        }
+
+        .gold-line {
+            width: 100px;
+            height: 2px;
+            background: #d4af37;
+            margin: 20px auto;
+        }
+
+        /* Menu Section */
+        .section {
+            padding: 100px 10%;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .potion-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            transition: transform 0.3s ease, border 0.3s ease;
+        }
+
+        .potion-card:hover {
+            transform: translateY(-10px);
+            border-color: #d4af37;
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        .potion-card h3 { color: #d4af37; margin-bottom: 15px; }
+
+        .btn {
+            margin-top: 30px;
+            padding: 15px 40px;
+            border: 1px solid #d4af37;
+            background: transparent;
+            color: #d4af37;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            background: #d4af37;
+            color: #000;
+        }
+
+        footer {
+            padding: 50px;
+            text-align: center;
+            font-size: 0.8rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>ALCHEMIST</h1>
+        <div>Menu • Locations • Secrets</div>
+    </nav>
+
+    <header class="hero">
+        <h2>Transmute Your Morning</h2>
+        <div class="gold-line"></div>
+        <p>Turning base beans into liquid gold since 1892.</p>
+        <button class="btn">Explore the Lab</button>
+    </header>
+
+    <section class="section">
+        <h2>Current Experiments</h2>
+        <div class="grid">
+            <div class="potion-card">
+                <h3>The Midnight Oil</h3>
+                <p>18-hour cold drip infused with activated charcoal and Madagascar vanilla.</p>
+            </div>
+            <div class="potion-card">
+                <h3>Solar Flare</h3>
+                <p>Light roast espresso topped with toasted orange zest and a honey-gold leaf.</p>
+            </div>
+            <div class="potion-card">
+                <h3>Lead to Gold</h3>
+                <p>Our signature heavy-bodied latte with salted caramel and spiced cinnamon.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Coffee Alchemist. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
